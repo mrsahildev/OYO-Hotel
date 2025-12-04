@@ -1,0 +1,604 @@
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        height: 300vh;
+        /* width: 100vw; */
+    }
+    .header-section{
+        position: sticky;
+        padding: 30px;
+        /* height: 150px; */
+        display: flex;
+        justify-content: space-evenly;
+        border: 1px solid gray;
+        cursor: pointer;
+    }
+    .header-business{
+        color: rgba(0, 0, 0, 0.877);
+    }
+    .header-business>p{
+        color: rgba(0, 0, 0, 0.61);
+    }
+
+    .nav-container{
+        display: flex;
+        justify-content: space-evenly;
+        border: 1px solid gray;
+        padding: 0px 40px 0px 40px;
+        background-color: whitesmoke;
+    }
+    .popular-bangalore{
+        width: 80px;
+        height: 40px;
+        border: none;
+        background-color: whitesmoke;
+        cursor: pointer;
+    }
+    .popular-bangalore:hover{
+        border: none;
+        background-color: white;
+    }
+    .popular-hyderabad{
+        width: 90px;
+        background-color: whitesmoke;
+        border: none;
+        cursor: pointer;
+    }
+    .popular-hyderabad:hover{
+        border: none;
+        background-color: white;
+    }
+
+    .popular-dnp{
+        width: 60px;
+        border: none;
+        background-color: whitesmoke;
+        cursor: pointer;
+    }
+    .popular-dnp:hover{
+        border: none;
+        background-color: white;
+    }
+    .Cities{
+        margin-top: 10px;
+    }
+    .Cities:hover{
+        color: red;
+        cursor: pointer;
+    }
+    .nav-section{
+        background-color: #454545;
+        height: 200px;
+    }
+    .nav-content{
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        color: white;
+        font-size: larger;
+    }
+    .nav-header{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        gap: 50px;
+        width: 70%;
+        height: 50px;
+        margin-left: 10%;
+        background-color: white;
+    }
+    .Chennai {
+        /* width: 320px; */
+        /* height: 50px; */
+        margin: 10px 0px 0px -10%;
+        border: none;
+        outline: none;
+        font-size: larger;
+    }
+    .Chennai:hover{
+        border: none;
+    }
+    option:hover{
+        color: red;
+    }
+    .dates{
+    padding: 10px;
+    margin-left: 10px;
+    }
+    .Guest{
+        padding: 10px;
+        margin-left: 15px;
+    }
+    .button{
+        margin-top: 10px;
+        background-color: green;
+        /* width: 150px; */
+        height: 49px;
+        margin-right: -114px;
+        border: none;
+        font-size: 20px;
+        font-weight: bolder;
+    }
+    .nav-sector{
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        margin-left: 10%;
+        padding: 30px;
+        color: white;
+        font-size: larger;
+        font-weight: bolder;
+    }
+    .Chennai-guests{
+        margin: 10px;
+        background-color: transparent;
+        border: 2px solid white;
+        border-radius: 5px;
+        color: white;
+        padding: 10px;
+    }
+    .Chennai-guests:hover{
+        background-color: rgba(0, 0, 0, 0.575);
+        cursor: pointer;
+    }
+    .sector-guests{
+        margin: 10px;
+        background-color: transparent;
+        border: 2px solid white;
+        border-radius: 5px;
+        color: white;
+        padding: 10px;
+    }
+    .sector-guests:hover{
+        background-color: rgba(0, 0, 0, 0.575);
+        cursor: pointer;
+    }
+    .Bangalore-guests{
+        margin: 10px;
+        background-color: transparent;
+        border: 2px solid white;
+        border-radius: 5px;
+        color: white;
+        padding: 10px;
+    }
+    .Bangalore-guests:hover{
+        background-color: rgba(0, 0, 0, 0.575);
+        cursor: pointer;
+    }
+    .hotel-img{
+        width: 1300px;
+        padding: 40px;
+        margin-left: 17px;
+    }
+    .hotel-2{
+        margin-left: 20px;
+        width: 1300px;
+        padding: 30px;
+    }
+    .section-container{
+        display: flex;
+        /* justify-content: center; */
+        padding: 30px;
+        border: 2px solid gray;
+        border-radius: 5px;
+        width: 85%;
+    }
+    .section-container{
+        margin-left: 10%;
+    }
+    .email{
+        margin-left: 20%;
+    }
+    .john{
+        height: 90%;
+        width: 300px;
+        padding: 10px;
+        font-size: 20px;
+        border: 1px solid gray;
+        border-radius: 2px;
+    }
+    .notify{
+        height: 120%;
+        width: 150px;
+        margin-left: 10px;
+        border: 1px solid rgba(255, 0, 0, 0.884);
+        border-radius: 5px;
+        background-color: rgba(255, 0, 0, 0.884);
+        color: white;
+        font-size: 15px;
+    }
+    .section-section{
+        background-color: whitesmoke;
+        /* padding: 20%; */
+        margin-top: 30px;
+        display: flex;
+    }
+    .around-img{
+        width: 700px;
+        padding: 20px;
+    }
+    .section-around{
+        padding: 20px;
+        margin-top: 30px;
+    }
+    .more{
+        padding: 20px;
+        margin-left: -10px;
+    }
+    .countries{
+        margin: 13% 0px 0px -35%;
+        display: flex;
+        /* padding: 10px; */
+    }
+    .countrie{
+        margin: 35px 0px 0px -50px;
+        color: rgba(0, 0, 0, 0.747);
+    }
+    .ease{
+        /* border: 2px solid red; */
+        margin: 10px;
+        /* height: 100px; */
+    }
+    .homes{
+        margin: 35px 0px 0px -120px;
+        color: rgba(0, 0, 0, 0.747);
+    }
+    .indonesia{
+        margin-top: 20%;
+    }
+    .malaysia{
+        display: flex;
+        justify-content: space-evenly;
+        margin-left: -180px;
+        gap: 140px;
+        color: rgba(0, 0, 0, 0.63);
+    }
+    .usuk{
+        margin-top: 25%;
+    }
+    .netherlands{
+        display: flex;
+        margin-left: -500px;
+        gap: 180px;
+        color: rgba(0, 0, 0, 0.63);
+    }
+    .footer{
+        background: #5d6770;
+        color: #fff;
+        padding: 40px;
+        font-family: Arial, sans-serif;
+        width: 100%;
+    }
+    .footer a{
+        color: white;
+        text-decoration: none;
+        font-size: 11px;
+    }
+    .footer a:hover{
+        text-decoration: underline;
+    }
+    .footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    }
+    .footer-top h1{
+        margin-top: -10px;
+        font-weight: bolder;
+    }
+    .World{
+        /* margin-left: -160px; */
+    }
+    .join{
+        margin-left: 350px;
+    }
+    button{
+        width: 130px;
+        height: 30px;
+        border: 1px solid white;
+        border-radius: 4%;
+        margin: 10px;
+        margin-top: -6px;
+    }
+    .footer-apps{
+        margin: 20px;
+        width: 500px;
+    }
+    .footer-apps p{
+        /* border: 2px solid red; */
+        font-size: 12px;
+    }
+    .store-buttons{
+        margin: 20px;
+    }
+    .app-store{
+        width: 130px;
+        margin-left: -22px;
+    }
+    .google-play{
+        width: 130px;
+    }
+    .footer-links{
+        /* border: 2px solid red; */
+        display: flex;
+        gap: 40px;
+        margin-left: 80%;
+        margin-top: -80px;
+    }
+    /* .col .cols{
+        display: flex;
+        flex-direction: column;
+        margin-left: 40px;
+        
+    } */
+    .col a{
+        display: flex;
+        gap: 30px;
+        height: 30px;
+        width: 100px;
+        /* border: 2px solid red; */
+    }
+    .cols a{
+        display: flex;
+        gap: 30px;
+        height: 30px;
+        width: 130px;
+    }
+
+    .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    }
+    .footer-bottom h3{
+        font-size: 14px;
+    }
+
+    .hotel-grid {
+    display: flex;
+    gap: 60px;
+    margin: 5px;
+    font-size: 20px;
+    margin-left: -3px;
+    }
+    #line{
+        margin: 10px;
+        width: 1200px;
+    }
+
+    .hotel-grid ul li{
+    list-style: none;
+    width: 140px;
+    }
+
+    .hotel-grid li {
+    /* margin-bottom: 8px; */
+    
+    } 
+    .hr{
+        margin: 20px;
+        width: 1250px;
+    }
+    .social-links ul{
+        display: flex;
+        gap: 20px;
+        list-style: none;
+    }
+    .facebook{
+        padding: 4px;
+        border: 1px solid white;
+        border-radius: 100%;
+    }
+    .insta{
+        padding: 4px;
+        border: 1px solid white;
+        border-radius: 100%;
+    }
+    .twitter{
+        padding: 4px;
+        border: 1px solid white;
+        border-radius: 100%;
+    }
+    .youtube{
+        padding: 4px;
+        border: 1px solid white;
+        border-radius: 100%;
+    }
+    .pinterest{
+        padding: 4px;
+        border: 1px solid white;
+        border-radius: 100%;
+    }
+    .Limited{
+        margin-left: 450%;
+        width: 100%;
+    }
+
+   @media (max-width: 415px) {
+
+    /* HEADER */
+    .header-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    /* NAV BAR BUTTONS */
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+        justify-content: center;
+    }
+
+    .nav-container button {
+        width: 100%;
+        max-width: 300px;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    /* NAV SEARCH BOX SECTION */
+    .nav-header {
+        flex-direction: column;
+        gap: 10px;
+        width: 95%;
+        margin-left: 2.5%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .Chennai,
+    .dates,
+    .Guest {
+        width: 100%;
+        margin: 5px 0;
+        font-size: 16px;
+    }
+
+    .button {
+        width: 100%;
+        margin: 0;
+        font-size: 18px;
+        height: 50px;
+    }
+
+    .nav-content {
+        text-align: center;
+        font-size: 20px;
+    }
+
+    /* HOTEL IMAGES */
+    .hotel-img,
+    .hotel-2 {
+        width: 100%;
+        padding: 10px;
+        margin-left: 0;
+    }
+
+    /* SECTION CONTAINER (EMAIL SIGN-UP ETC.) */
+    .section-container {
+        flex-direction: column;
+        width: 95%;
+        margin-left: 2.5%;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .john {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .notify {
+        width: 100%;
+        height: 50px;
+        font-size: 17px;
+    }
+
+    /* AROUND THE WORLD SECTION */
+    .section-section {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .around-img {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .section-around,
+    .more {
+        width: 100%;
+        padding: 10px;
+        margin-left: 0;
+    }
+
+    /* COUNTRIES, HOMES, POPULAR LISTS */
+    .countries,
+    .malaysia,
+    .netherlands {
+        flex-direction: column;
+        margin: 0 !important;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .countrie,
+    .homes {
+        margin: 0;
+        text-align: center;
+    }
+
+    /* FOOTER SECTION */
+    .footer {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-apps {
+        width: 100%;
+        margin: auto;
+    }
+
+    .app-store,
+    .google-play {
+        width: 140px;
+    }
+
+    /* FOOTER LINKS */
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-left: 0;
+        margin-top: 20px;
+        align-items: center;
+    }
+
+    .col a,
+    .cols a {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* HOTEL GRID LIST */
+    .hotel-grid {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .hotel-grid ul li {
+        width: 100%;
+    }
+
+    #line,
+    .hr {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* SOCIAL ICONS */
+    .social-links ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .Limited {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+}
